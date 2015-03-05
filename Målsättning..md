@@ -1,0 +1,2 @@
+##Målsättning:
+Jag ska göra en sida som är lämplig för idrottsskolan och för personerna som ska använda sidan. Den ska se professionell ut men även yngre barn ska kunna läsa och förstå saker på hemsidan.
