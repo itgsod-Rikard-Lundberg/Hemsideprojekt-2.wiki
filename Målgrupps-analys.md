@@ -15,5 +15,8 @@ Vill kunna hålla koll på eventuella möten och liknande, men även veta saker 
 Vill veta vad för ämnen det undervisas på skolan, och kunna besöka/kontakta skolan och få svar på eventuella frågor.
 
 ###Lärare som söker jobb:
-Vill kunna kontakta skolan för att kolla om 
+Vill kunna kontakta skolan för att kolla om de har det som krävs för att jobba på skolan men även veta om det finns plats för de att undervisa där, de vill även veta vad det är för slags skola och liknande.
+
+##Gemensamt:
+Alla vill hålla koll på vad som händer på skolan, och de flesta vill kunna kontakta folk som arbetar på skolan.
 
