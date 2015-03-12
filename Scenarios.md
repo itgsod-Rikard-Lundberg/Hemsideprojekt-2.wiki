@@ -8,4 +8,4 @@ Pernilla är en lärare som precis blivit arbetslös då hennes tidigare skola g
 
 ### Scenario 3:
 
-Lillemor går på FASTOI, men har en sjukdom som gör så att hon missar väldigt många skoldagar, därför vill hon kunna använda skolans hemsida som någon slags portal där hon kan se uppgifter, och även hålla koll på vad som görs på lektionerna. Hon vill även kunna kontakta sina lärare vid eventuella frågor om undervisningen i sin helhet.
+Lillemor går på FASTOI, men har en sjukdom som gör så att hon missar väldigt många skoldagar, därför vill hon kunna använda skolans hemsida för att komma åt elevernas skolsida där hon kan se uppgifter, och även hålla koll på vad som görs på lektionerna. Hon vill även kunna kontakta sina lärare vid eventuella frågor om undervisningen i sin helhet.
