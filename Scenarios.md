@@ -7,3 +7,5 @@ Elliot ska precis börja välja skola inför sitt framtida gymnasieval, han är 
 Pernilla är en lärare som precis blivit arbetslös då hennes tidigare skola gick i konkurs, Pernilla flyttade precis till söder och vill därför gå i en skola som ligger nära där hon bor. Hon är en utbildad mattelärare och vill kolla upp olika gymnasier i närheten och ha möjligheten att kontakta de. Så hon hittar FASTOAIs sida och hittar kontaktuppgifter och liknande så hon kan kontakta skolan och lämna in en jobbansökan via mejl och liknande. 
 
 ### Scenario 3:
+
+Lillemor går på FASTOI, men har en sjukdom som gör så att hon missar väldigt många skoldagar, därför vill hon kunna använda skolans hemsida som någon slags portal där hon kan se uppgifter, och även hålla koll på vad som görs på lektionerna. Hon vill även kunna kontakta sina lärare vid eventuella frågor om undervisningen i sin helhet.
